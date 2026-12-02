@@ -18,7 +18,7 @@ services:
       - 9095:9091
     restart: unless-stopped
   jdownloader:
-    image: jlesage/jdownloader-2:v26.01.1
+    image: jlesage/jdownloader-2:v26.11.2
     container_name: jdownloader
     volumes:
       - ~/jdownloader:/config
